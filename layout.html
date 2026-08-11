@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        header {
+            background-color: gray;
+            padding: 30px;
+            text-align: center;
+            font-size: 35px;
+            color: white;
+        }
+
+        nav {
+            float: left;
+            width: 30%;
+            height: 200px;
+            background-color: cornsilk;
+            /* padding: 20px; */
+        }
+
+        nav ul {
+            list-style-type: circle;
+            padding: 0;
+        }
+
+        a {
+            text-decoration: none;
+            color: red;
+        }
+
+        article {
+            float: left;
+            padding: 20px;
+            width: 70%;
+            background-color: #f1f1f1;
+            height: 400px;
+        }
+
+        section::after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+
+        footer {
+            padding: 10px;
+            text-align: center;
+            color: white;
+            background-color: gray;
+        }
+
+        @media (max-width: 600px) {
+
+            nav,
+            article {
+                width: 100%;
+                height: auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h2>Cities</h2>
+    </header>
+
+    <section>
+        <nav>
+            <ul>
+                  <li><a href="/table.html">table</a></li>
+                <li><a href="/layout.html">Layout</a></li>
+                <li><a href="/inputform.html">Inputform</a></li>
+                <li><a href="/index.html">HOME</a></li>
+                <li><a href="https://www.kmutnb.ac.th/life-in-the-university/prachinburi.aspx">KMUTNB</a></li>
+                <li><a href="https://www.fitm.kmutnb.ac.th/">FITM</a></li>
+                <li><a href="https://www.facebook.com/flukezagamerthy/">FACEBOOK</a></li>
+
+            </ul>
+        </nav>
+
+        <article>
+            <table border="1">
+                <tr>
+                    <td>1</td>
+                    <td>2</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>4</td>
+                </tr>
+                <tr>
+                    <td>5</td>
+                    <td>6</td>
+                </tr>
+            </table>
+            <br>
+            <!-- table>tr*3>td*2 -->
+
+
+            <!-- <p>6906022511331</p>
+            <p>ธนภัทร รัตนวัน</p>
+            <p>ฟลุ๊ค</p>
+            <img src="/image/sef.jpg" alt="my self" width="200px"> -->
+
+        </article>
+    </section>
+
+    <footer>
+        <p>Footer</p>
+    </footer>
+
+
+
+
+
+</body>
+
+</html>

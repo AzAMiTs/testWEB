@@ -1,0 +1,24 @@
+body {
+    background-color: rgba(50, 221, 198, 0.596);
+}
+
+.cred {
+    color: red;
+}
+
+.cblue {
+    color: navy;
+}
+
+.font1 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.size1{
+    font-size: 80px;
+    font-weight: bold;
+}
+
+#green{
+    color: green;
+}

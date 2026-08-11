@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout</title>
+    <link rel="stylesheet" href="css/styleform.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        header {
+            background-color: gray;
+            padding: 30px;
+            text-align: center;
+            font-size: 35px;
+            color: white;
+        }
+
+        nav {
+            float: left;
+            width: 30%;
+            height: 1000px;
+            background-color: cornsilk;
+            /* padding: 20px; */
+        }
+
+        nav ul {
+            list-style-type: circle;
+            padding: 0;
+        }
+
+        a {
+            text-decoration: none;
+            color: red;
+        }
+
+        article {
+            float: left;
+            padding: 20px;
+            width: 70%;
+            background-color: #f1f1f1;
+            height: 1000px;
+        }
+
+        section::after {
+            content: "";
+            display: table;
+            clear: both;
+        }
+
+        footer {
+            padding: 10px;
+            text-align: center;
+            color: white;
+            background-color: gray;
+        }
+
+        @media (max-width: 600px) {
+
+            nav,
+            article {
+                width: 100%;
+                height: auto;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h2>Cities</h2>
+    </header>
+
+    <section>
+        <nav>
+            <ul>
+                <li><a href="/table.html">table</a></li>
+                <li><a href="/layout.html">Layout</a></li>
+                <li><a href="/inputform.html">Inputform</a></li>
+                <li><a href="/index.html">HOME</a></li>
+                <li><a href="https://www.kmutnb.ac.th/life-in-the-university/prachinburi.aspx">KMUTNB</a></li>
+                <li><a href="https://www.fitm.kmutnb.ac.th/">FITM</a></li>
+                <li><a href="https://www.facebook.com/flukezagamerthy/">FACEBOOK</a></li>
+
+            </ul>
+        </nav>
+
+        <article>
+            <h1>Input form</h1>
+            <form action="">
+
+                <label for="">Drop down list : </label>
+                <select name="" id="">
+                    <optgroup label="วิชาบังคับ">
+                        <option value="COM PRO">COM PROGRAMMING</option>
+                        <option value="INTRO">INTRO TO INE</option>
+                        <option value="DATA COM">DATA COMMUCATION</option>
+                    </optgroup>
+                    
+                    <optgroup label="วิชาเลือก">
+                        <option value="MUSIC">MUSIC</option>
+                        <option value="SPORT">SPORT</option>
+                        <option value="MOVIE">MOVIE</option>
+                    </optgroup>
+                </select>
+
+                <label for="">ชื่อ-นามสกุล :</label><br>
+                <input type="text" name="" id="" required> <br> <br>
+                <label for="">ชื่อเล่น :</label>
+                <input type="text" name="" id=""> <br><br>
+                สาขาวิชา : <br>
+
+                <input type="checkbox" id="" name="Major1" value="IT">
+                <label for=""> IT</label><br>
+                <input type="checkbox" id="" name="Major2" value="ITI">
+                <label for=""> ITI</label><br>
+                <input type="checkbox" id="" name="Major3" value="ITT">
+                <label for=""> ITT</label><br>
+                <input type="checkbox" id="" name="Major4" value="INE">
+                <label for=""> INE</label><br>
+                <input type="checkbox" id="" name="Major5" value="INET">
+                <label for=""> INET</label><br>
+
+
+                <select name="" id="">
+                    <option value="IT">IT</option>
+                    <option value="ITI">ITI</option>
+                    <option value="ITT">ITT</option>
+                    <option value="INE">INE</option>
+                    <option value="INET">INET</option>
+                </select> <br><br>
+
+                เบอร์โทรศัพท์ : <br>
+                <input type="tel" name="tel" id="" pattern="[0-9]{3}-[0-9]{4}-[0-9]{3}">
+                <br><br>
+
+                <label for="">วันเดือนปีเกิด :</label><br>
+                <input type="date" name="birthday" id=""> <br> <br>
+                <label for="">เวลาเกิด</label> <br>
+                <input type="time" name="appt" id=""> <br> <br>
+
+                <label for="">email :</label><br>
+                <input type="email" name="" id=""> <br> <br>
+                <label for="">ใส่รูปภาพนักศึกษา</label><br>
+                <input type="file" name="filepic" src="" alt=""> <br><br>
+
+                <label for="">น้ำหนัก (กก.)</label> <br>
+                <input type="number" name="weight" min="1" max="200"> <br><br>
+                <label for="">ส่วนสูง (ซม.)</label> <br>
+                <input type="number" name="height" min="100" max="200"> <br><br>
+
+                <label for="">ประวัติการศึกษา</label> <br>
+                <input type="radio" name="Graduated" value="ม.6" id="">
+                <label for="">ม.6</label> <br>
+                <input type="radio" name="Graduated" value="ปวช." id="">
+                <label for="">ปวช.</label> <br>
+                <input type="radio" name="Graduated" value="ปวส." id="">
+                <label for="">ปวส.</label> <br>
+                <input type="radio" name="Graduated" value="อนุปริญญา" id="">
+                <label for="">อนุปริญญา</label> <br><br>
+
+                <label for="">url facebook</label> <br>
+                <input type="url" name="facebook" id=""> <br><br>
+
+                <input type="submit" value="confirm">
+                <input type="reset" value="reset">
+
+
+                <button type="button" class="btn btn-success">Success</button>
+                <button type="button" class="btn btn-warning">Warning</button>
+                <button type="button" class="btn btn-danger">Danger</button>
+            </form>
+
+        </article>
+    </section>
+
+    <footer>
+        <p>Footer</p>
+    </footer>
+
+
+
+
+
+</body>
+
+</html>
